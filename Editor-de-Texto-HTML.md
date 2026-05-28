@@ -1,7 +1,3 @@
-## Guía
-
-***
-
 ### Código Básico<br>
 font-size:27px;<br>
 color:black;<br>
